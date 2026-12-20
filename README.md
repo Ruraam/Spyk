@@ -1,4 +1,6 @@
-# SPYK
+<div align="center">
+<img src="https://raw.githubusercontent.com/Ruraam/Spyk/9a8f21c3f002549aadde750d2d0c95019dc63066/.assets/spyk-banner.svg" width="700" />
+
 
 **Less computation. Less guessing. More guarantees.**
 
