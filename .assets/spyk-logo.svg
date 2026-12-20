@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">SPYK</title>
+  <desc id="desc">Deux chevrons et une barre oblique dessinent un S, du vert menthe au bleu indigo.</desc>
+  <defs>
+    <linearGradient id="mint" x1="0.11" y1="1" x2=".89" y2="0">
+      <stop offset="0" stop-color="#008EB6"/>
+      <stop offset="0.48" stop-color="#00BFAF"/>
+      <stop offset="1" stop-color="#4CECB5"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".05" x2=".97" y1=".95" y2=".19">
+      <stop offset="0" stop-color="#24C0FF"/>
+      <stop offset="0.5" stop-color="#387BFF"/>
+      <stop offset="1" stop-color="#7053F3"/>
+    </linearGradient>
+    <linearGradient id="slash" x1="0" x2="1" y1="1" y2="0">
+      <stop offset="0" stop-color="#05C8D1"/>
+      <stop offset="1" stop-color="#3892FF"/>
+    </linearGradient>
+    <path id="arm" d="M220 20H94Q78 20 66 32L35 63C17 81 17 105 35 123L61 149 96 114 79 97Q74 92 79 87L95 71Q100 66 107 66H174Z"/>
+    <path id="bar" d="M79 148 135 92H161L105 148Z"/>
+  </defs>
+  <use xlink:href="#arm" fill="url(#mint)"/>
+  <use xlink:href="#arm" transform="rotate(180 120 120)" fill="url(#sky)"/>
+  <use xlink:href="#bar" fill="url(#slash)"/>
+</svg>
