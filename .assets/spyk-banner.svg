@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="400" viewBox="0 0 1440 400" role="img" aria-labelledby="title desc">
+  <title id="title">SPYK — Write less. Verify more.</title>
+  <desc id="desc">Le S de SPYK, vert menthe et bleu indigo, encadré par deux faisceaux de lignes sur fond bleu nuit.</desc>
+  <style> 
+    @media (prefers-reduced-motion: no-preference) {
+      .glint { animation: trace 6.8s linear infinite }
+      .pulse { animation: stream 5.4s linear infinite }
+      .p2 { animation-duration: 6.6s; animation-delay: -2.9s }
+      .p3 { animation-duration: 5.9s; animation-delay: -4.5s }
+      .p4 { animation-duration: 7.4s; animation-delay: -1.7s }
+      .right .pulse { animation-direction: reverse }
+      .right .p1 { animation-delay: -2.4s }
+      .right .p2 { animation-delay: -1.2s }
+      .right .p3 { animation-delay: -4.4s }
+      .right .p4 { animation-delay: -5.3s }
+    }
+    @keyframes stream {
+      from { stroke-dashoffset: 64 }
+      to { stroke-dashoffset: -628 }
+    }
+    @keyframes trace {
+       0% { transform: translate(256px,43px); opacity: 0 }
+       6% { transform: translate(198px,43px); opacity: .8 }
+      16% { transform: translate(101px,43px); opacity: 1 }
+      18% { transform: translate(83px,48px) }
+      20% { transform: translate(69px,61px) }
+      22% { transform: translate(55px,75px) }
+      24% { transform: translate(49px,92px) }
+      26% { transform: translate(57px,110px) }
+      29% { transform: translate(78px,131px); opacity: .8 }
+      31% { transform: translate(96px,144px); opacity: .6 }
+      38% { transform: translate(144px,96px); opacity: 1 }
+      40% { transform: translate(162px,109px); opacity: .8 }
+      43% { transform: translate(183px,130px) }
+      45% { transform: translate(191px,148px) }
+      47% { transform: translate(185px,165px) }
+      49% { transform: translate(171px,179px) }
+      51% { transform: translate(157px,192px) }
+      53% { transform: translate(139px,197px); opacity: 1 }
+      63% { transform: translate(42px,197px); opacity: .8 }
+      69%, 100% { transform: translate(-16px,197px); opacity: 0 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="mint" x1="0.11" y1="1" x2=".89" y2="0">
+      <stop offset="0" stop-color="#008EB6"/>
+      <stop offset="0.48" stop-color="#00BFAF"/>
+      <stop offset="1" stop-color="#4CECB5"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".05" x2=".97" y1=".95" y2=".19">
+      <stop offset="0" stop-color="#24C0FF"/>
+      <stop offset="0.5" stop-color="#387BFF"/>
+      <stop offset="1" stop-color="#7053F3"/>
+    </linearGradient>
+    <linearGradient id="slash" x1="0" x2="1" y1="1" y2="0">
+      <stop offset="0" stop-color="#05C8D1"/>
+      <stop offset="1" stop-color="#3892FF"/>
+    </linearGradient>
+    <path id="arm" d="M220 20H94Q78 20 66 32L35 63C17 81 17 105 35 123L61 149 96 114 79 97Q74 92 79 87L95 71Q100 66 107 66H174Z"/>
+    <path id="bar" d="M79 148 135 92H161L105 148Z"/>
+    <clipPath id="symbol">
+      <use xlink:href="#arm"/>
+      <use xlink:href="#arm" transform="rotate(180 120 120)"/>
+      <use xlink:href="#bar"/>
+    </clipPath>
+    <radialGradient id="shine" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".42"/>
+      <stop offset="0.5" stop-color="#D1FCFF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#D1FCFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aa" cx="0" cy="0" r="1" gradientTransform="translate(45 147) scale(526 450)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#008781" stop-opacity="0.21"/>
+      <stop offset="1" stop-color="#008781" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bb" cx="0" cy="0" r="1" gradientTransform="translate(1395 253) scale(527 460)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4740BF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#4740BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cc" cx="0" cy="0" r="1" gradientTransform="translate(456 186) scale(312 300)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1471BD" stop-opacity="0.085"/>
+      <stop offset="1" stop-color="#1471BD" stop-opacity="0"/>
+    </radialGradient>
+    <g id="strands" fill="none" stroke-width="1.25">
+      <path id="s0" d="M-20 94H63C152 94 185 174 116 243L-92 451" opacity="0.96"/>
+      <path id="s1" d="M-20 102H69C158 102 191 182 122 251L-86 459" opacity="0.93"/>
+      <path id="s2" d="M-20 110H75C164 110 197 190 128 259L-80 467" opacity="0.89"/>
+      <path id="s3" d="M-20 118H81C170 118 203 198 134 267L-74 475" opacity="0.86"/>
+      <path id="s4" d="M-20 126H87C176 126 209 206 140 275L-68 483" opacity="0.83"/>
+      <path id="s5" d="M-20 134H93C182 134 215 214 146 283L-62 491" opacity="0.79"/>
+      <path id="s6" d="M-20 142H99C188 142 221 222 152 291L-56 499" opacity="0.76"/>
+      <path id="s7" d="M-20 150H105C194 150 227 230 158 299L-50 507" opacity="0.73"/>
+      <path id="s8" d="M-20 158H111C200 158 233 238 164 307L-44 515" opacity="0.70"/>
+      <path id="s9" d="M-20 166H117C206 166 239 246 170 315L-38 523" opacity="0.66"/>
+      <path id="s10" d="M-20 174H123C212 174 245 254 176 323L-32 531" opacity="0.63"/>
+      <path id="s11" d="M-20 182H129C218 182 251 262 182 331L-26 539" opacity="0.60"/>
+      <path id="s12" d="M-20 190H135C224 190 257 270 188 339L-20 547" opacity="0.56"/>
+      <path id="s13" d="M-20 198H141C230 198 263 278 194 347L-14 555" opacity="0.53"/>
+      <path id="s14" d="M-20 206H147C236 206 269 286 200 355L-8 563" opacity="0.50"/>
+      <path id="s15" d="M-20 214H153C242 214 275 294 206 363L-2 571" opacity="0.46"/>
+      <path id="s16" d="M-20 222H159C248 222 281 302 212 371L4 579" opacity="0.43"/>
+      <path id="s17" d="M-20 230H165C254 230 287 310 218 379L10 587" opacity="0.40"/>
+      <path id="s18" d="M-20 238H171C260 238 293 318 224 387L16 595" opacity="0.37"/>
+      <path id="s19" d="M-20 246H177C266 246 299 326 230 395L22 603" opacity="0.33"/>
+      <path id="s20" d="M-20 254H183C272 254 305 334 236 403L28 611" opacity="0.30"/>
+      <path id="s21" d="M-20 262H189C278 262 311 342 242 411L34 619" opacity="0.27"/>
+      <path id="s22" d="M-20 270H195C284 270 317 350 248 419L40 627" opacity="0.23"/>
+      <path id="s23" d="M-20 278H201C290 278 323 358 254 427L46 635" opacity="0.20"/>
+      <path id="s24" d="M-20 286H207C296 286 329 366 260 435L52 643" opacity="0.17"/>
+    </g>
+    <linearGradient id="wave0" x1="0" x2="0.62" y1="0" y2="1">
+      <stop offset="0" stop-color="#54FFD2" stop-opacity=".15"/>
+      <stop offset="0.333333" stop-color="#06B6CE" stop-opacity=".62"/>
+      <stop offset="0.666667" stop-color="#54FFD2" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#54FFD2" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" x2="0.62" y1="0" y2="1">
+      <stop offset="0" stop-color="#9D8BFF" stop-opacity=".15"/>
+      <stop offset="0.333333" stop-color="#4598FF" stop-opacity=".62"/>
+      <stop offset="0.666667" stop-color="#9D8BFF" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#9D8BFF" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="400" fill="#080F1D"/>
+  <rect width="1440" height="400" fill="url(#aa)"/>
+  <rect width="1440" height="400" fill="url(#bb)"/>
+  <rect width="1440" height="400" fill="url(#cc)"/>
+  <g>
+    <use xlink:href="#strands" stroke="url(#wave0)"/>
+    <g fill="none" stroke="#54FFD2" stroke-linecap="round">
+      <path class="pulse p1" d="M-20 110H75C164 110 197 190 128 259L-80 467" stroke-width="3" stroke-dasharray="25 940" stroke-dashoffset="-136" opacity="0.94"/>
+      <path class="pulse p2" d="M-20 158H111C200 158 233 238 164 307L-44 515" stroke-width="2.7" stroke-dasharray="14 940" stroke-dashoffset="-280" opacity="0.96"/>
+      <path class="pulse p3" d="M-20 198H141C230 198 263 278 194 347L-14 555" stroke-width="2.5" stroke-dasharray="32 940" stroke-dashoffset="-58" opacity="0.82"/>
+      <path class="pulse p4" d="M-20 246H177C266 246 299 326 230 395L22 603" stroke-width="3" stroke-dasharray="19 940" stroke-dashoffset="-105" opacity="0.9"/>
+    </g>
+  </g>
+  <g class="right" transform="rotate(180 720 200)">
+    <use xlink:href="#strands" stroke="url(#wave1)"/>
+    <g fill="none" stroke="#9D8BFF" stroke-linecap="round">
+      <path class="pulse p1" d="M-20 110H75C164 110 197 190 128 259L-80 467" stroke-width="3" stroke-dasharray="25 940" stroke-dashoffset="-136" opacity="0.94"/>
+      <path class="pulse p2" d="M-20 158H111C200 158 233 238 164 307L-44 515" stroke-width="2.7" stroke-dasharray="14 940" stroke-dashoffset="-280" opacity="0.96"/>
+      <path class="pulse p3" d="M-20 198H141C230 198 263 278 194 347L-14 555" stroke-width="2.5" stroke-dasharray="32 940" stroke-dashoffset="-58" opacity="0.82"/>
+      <path class="pulse p4" d="M-20 246H177C266 246 299 326 230 395L22 603" stroke-width="3" stroke-dasharray="19 940" stroke-dashoffset="-105" opacity="0.9"/>
+    </g>
+  </g>
+  <g transform="translate(348.95 81.20) scale(0.99)">
+    <use xlink:href="#arm" fill="url(#mint)"/>
+    <use xlink:href="#arm" transform="rotate(180 120 120)" fill="url(#sky)"/>
+    <use xlink:href="#bar" fill="url(#slash)"/>
+    <g clip-path="url(#symbol)">
+      <circle class="glint" r="52" fill="url(#shine)" opacity="0"/>
+    </g>
+  </g>
+  <g transform="translate(614.75 114) scale(1.1)">
+    <g fill="#F5F8FF" fill-rule="evenodd">
+      <path d="M92 0H30C12 0 0 12 0 30S12 60 30 60H55C61 60 64 64 64 69C64 75 61 78 55 78H20L-2 100H58C76 100 89 87 89 69C89 51 77 39 59 39H34C28 39 25 36 25 30C25 25 28 22 34 22H70Z"/>
+      <path transform="translate(107)" d="M0 100V0H52C77 0 91 14 91 35C91 56 77 70 52 70H25V100ZM25 49H50C60 49 66 44 66 35S60 21 50 21H25Z"/>
+      <path transform="translate(202)" d="M0 0H29L52 40L75 0H104L64.5 64V100H39.5V64Z"/>
+      <path transform="translate(316)" d="M0 0H25V39H34L66 0H96L55.5 48L99 100H67L34 60H25V100H0Z"/>
+    </g>
+    <g fill="#B2C5D8">
+      <path d="M2.9 148 0.53 127.45H3.01L4.53 142.43Q4.62 143.33 4.69 144.36Q4.76 145.38 4.78 146.03Q4.84 145.38 4.93 144.36Q5.01 143.33 5.15 142.43L7.12 127.45H9.91L11.74 142.43Q11.82 143.33 11.93 144.36Q12.05 145.38 12.13 146.03Q12.16 145.38 12.24 144.36Q12.33 143.33 12.41 142.43L13.96 127.45H16.38L13.93 148H10.55L8.78 132.8Q8.67 131.87 8.6 130.9Q8.53 129.93 8.5 129.34Q8.42 129.93 8.36 130.9Q8.3 131.87 8.19 132.8L6.25 148Z"/>
+      <path d="M20.35 148V132.52H23.11V135.5H23.14Q23.36 133.98 24.44 133.11Q25.53 132.24 27.33 132.24Q29.72 132.24 31.04 133.72Q32.37 135.19 32.37 137.87V139.22H29.58V137.9Q29.58 134.66 26.4 134.66Q24.8 134.66 23.97 135.59Q23.14 136.52 23.14 138.23V148Z"/>
+      <path d="M36.95 148V145.47H42.39V135.05H37.52V132.52H45.17V145.47H50.27V148ZM43.51 129.79Q42.56 129.79 41.99 129.3Q41.43 128.81 41.43 127.96Q41.43 127.09 41.99 126.58Q42.56 126.07 43.51 126.07Q44.47 126.07 45.03 126.58Q45.6 127.09 45.6 127.96Q45.6 128.81 45.03 129.3Q44.47 129.79 43.51 129.79Z"/>
+      <path d="M61.92 148Q59.92 148 58.75 146.85Q57.58 145.69 57.58 143.78V135.05H53.17V132.52H57.58V128.16H60.37V132.52H66.65V135.05H60.37V143.75Q60.37 144.51 60.81 144.99Q61.24 145.47 61.98 145.47H66.51V148Z"/>
+      <path d="M77.68 148.28Q74.89 148.28 73.19 146.62Q71.49 144.96 71.49 142.09V138.43Q71.49 135.56 73.19 133.9Q74.89 132.24 77.68 132.24Q79.54 132.24 80.93 132.98Q82.32 133.73 83.1 135.07Q83.87 136.4 83.87 138.18V140.96H74.22V142.31Q74.22 144 75.15 144.96Q76.08 145.92 77.68 145.92Q79.03 145.92 79.9 145.41Q80.78 144.9 80.95 144H83.73Q83.45 145.97 81.79 147.13Q80.13 148.28 77.68 148.28ZM74.22 138.18V138.91H81.14V138.18Q81.14 136.4 80.24 135.45Q79.34 134.49 77.68 134.49Q76.02 134.49 75.12 135.45Q74.22 136.4 74.22 138.18Z"/>
+      <path d="M114.61 148Q112.5 148 111.23 146.76Q109.96 145.52 109.96 143.47V129.99H104.67V127.45H112.75V143.44Q112.75 144.37 113.27 144.92Q113.79 145.47 114.69 145.47H119.39V148Z"/>
+      <path d="M129.61 148.28Q126.82 148.28 125.12 146.62Q123.42 144.96 123.42 142.09V138.43Q123.42 135.56 125.12 133.9Q126.82 132.24 129.61 132.24Q131.47 132.24 132.86 132.98Q134.25 133.73 135.03 135.07Q135.8 136.4 135.8 138.18V140.96H126.15V142.31Q126.15 144 127.08 144.96Q128 145.92 129.61 145.92Q130.96 145.92 131.83 145.41Q132.7 144.9 132.87 144H135.66Q135.38 145.97 133.72 147.13Q132.06 148.28 129.61 148.28ZM126.15 138.18V138.91H133.07V138.18Q133.07 136.4 132.17 135.45Q131.27 134.49 129.61 134.49Q127.95 134.49 127.05 135.45Q126.15 136.4 126.15 138.18Z"/>
+      <path d="M146.3 148.23Q143.65 148.23 142.19 147.04Q140.73 145.86 140.73 143.72H143.48Q143.48 144.74 144.23 145.31Q144.98 145.89 146.3 145.89H147.54Q148.92 145.89 149.66 145.3Q150.41 144.71 150.41 143.64Q150.41 141.75 148.55 141.53L144.38 140.94Q142.72 140.68 141.82 139.57Q140.92 138.46 140.92 136.69Q140.92 134.6 142.33 133.45Q143.74 132.3 146.27 132.3H147.51Q149.87 132.3 151.34 133.42Q152.8 134.55 152.88 136.4H150.07Q150.01 135.62 149.34 135.1Q148.66 134.57 147.51 134.57H146.27Q145 134.57 144.31 135.14Q143.62 135.7 143.62 136.66Q143.62 138.21 145.17 138.4L149.08 138.97Q153.11 139.5 153.11 143.64Q153.11 145.83 151.66 147.03Q150.21 148.23 147.54 148.23Z"/>
+      <path d="M163.61 148.23Q160.96 148.23 159.5 147.04Q158.03 145.86 158.03 143.72H160.79Q160.79 144.74 161.54 145.31Q162.28 145.89 163.61 145.89H164.85Q166.23 145.89 166.97 145.3Q167.72 144.71 167.72 143.64Q167.72 141.75 165.86 141.53L161.69 140.94Q160.03 140.68 159.13 139.57Q158.23 138.46 158.23 136.69Q158.23 134.6 159.64 133.45Q161.05 132.3 163.58 132.3H164.82Q167.18 132.3 168.65 133.42Q170.11 134.55 170.19 136.4H167.38Q167.32 135.62 166.65 135.1Q165.97 134.57 164.82 134.57H163.58Q162.31 134.57 161.62 135.14Q160.93 135.7 160.93 136.66Q160.93 138.21 162.48 138.4L166.39 138.97Q170.42 139.5 170.42 143.64Q170.42 145.83 168.97 147.03Q167.52 148.23 164.85 148.23Z"/>
+      <path fill="#58E3C0" d="M181.54 148.28Q180.47 148.28 179.81 147.63Q179.14 146.99 179.14 145.97Q179.14 144.9 179.81 144.23Q180.47 143.55 181.54 143.55Q182.61 143.55 183.27 144.23Q183.93 144.9 183.93 145.97Q183.93 146.99 183.27 147.63Q182.61 148.28 181.54 148.28Z"/>
+      <path d="M214.27 148 209.01 127.45H211.88L215.28 141.3Q215.62 142.62 215.86 143.85Q216.1 145.07 216.21 145.72Q216.3 145.07 216.56 143.83Q216.83 142.6 217.14 141.27L220.43 127.45H223.3L218.01 148Z"/>
+      <path d="M233.46 148.28Q230.68 148.28 228.97 146.62Q227.27 144.96 227.27 142.09V138.43Q227.27 135.56 228.97 133.9Q230.68 132.24 233.46 132.24Q235.32 132.24 236.71 132.98Q238.11 133.73 238.88 135.07Q239.66 136.4 239.66 138.18V140.96H230V142.31Q230 144 230.93 144.96Q231.86 145.92 233.46 145.92Q234.81 145.92 235.69 145.41Q236.56 144.9 236.73 144H239.52Q239.23 145.97 237.57 147.13Q235.91 148.28 233.46 148.28ZM230 138.18V138.91H236.93V138.18Q236.93 136.4 236.03 135.45Q235.12 134.49 233.46 134.49Q231.8 134.49 230.9 135.45Q230 136.4 230 138.18Z"/>
+      <path d="M245.37 148V132.52H248.13V135.5H248.16Q248.38 133.98 249.46 133.11Q250.55 132.24 252.35 132.24Q254.74 132.24 256.06 133.72Q257.39 135.19 257.39 137.87V139.22H254.6V137.9Q254.6 134.66 251.42 134.66Q249.82 134.66 248.99 135.59Q248.16 136.52 248.16 138.23V148Z"/>
+      <path d="M261.97 148V145.47H267.41V135.05H262.54V132.52H270.19V145.47H275.29V148ZM268.53 129.79Q267.58 129.79 267.01 129.3Q266.45 128.81 266.45 127.96Q266.45 127.09 267.01 126.58Q267.58 126.07 268.53 126.07Q269.49 126.07 270.05 126.58Q270.62 127.09 270.62 127.96Q270.62 128.81 270.05 129.3Q269.49 129.79 268.53 129.79Z"/>
+      <path d="M282.89 148V137.16H278.44V134.63H282.89V131.51Q282.89 129.65 284.1 128.55Q285.31 127.45 287.39 127.45H291.92V129.96H287.39Q285.67 129.96 285.67 131.54V134.63H291.92V137.16H285.67V148Z"/>
+      <path d="M299.18 153.07 301.43 147.07 295.66 132.52H298.62L302.11 141.67Q302.34 142.26 302.56 142.93Q302.79 143.61 302.87 144.12Q302.95 143.61 303.15 142.93Q303.35 142.26 303.57 141.67L306.81 132.52H309.77L302.08 153.07Z"/>
+      <path d="M330.48 148V132.52H332.84V134.63H332.93Q333.04 133.56 333.73 132.9Q334.42 132.24 335.49 132.24Q336.53 132.24 337.23 132.86Q337.94 133.48 338.25 134.52Q338.42 133.45 339.12 132.84Q339.82 132.24 340.89 132.24Q342.36 132.24 343.26 133.35Q344.16 134.46 344.16 136.24V148H341.63V136.26Q341.63 135.39 341.19 134.87Q340.75 134.35 340.02 134.35Q339.29 134.35 338.87 134.86Q338.45 135.36 338.45 136.26V148H336.19V136.26Q336.19 135.39 335.77 134.87Q335.35 134.35 334.62 134.35Q333.89 134.35 333.45 134.86Q333.01 135.36 333.01 136.26V148Z"/>
+      <path d="M354.63 148.23Q351.79 148.23 350.11 146.59Q348.44 144.96 348.44 142.03V138.49Q348.44 135.56 350.11 133.93Q351.79 132.3 354.63 132.3Q357.47 132.3 359.15 133.93Q360.82 135.56 360.82 138.49V142.03Q360.82 144.96 359.15 146.59Q357.47 148.23 354.63 148.23ZM354.63 145.78Q356.2 145.78 357.12 144.89Q358.03 144 358.03 142.29V138.23Q358.03 136.52 357.12 135.63Q356.2 134.74 354.63 134.74Q353.05 134.74 352.14 135.63Q351.22 136.52 351.22 138.23V142.29Q351.22 144 352.14 144.89Q353.05 145.78 354.63 145.78Z"/>
+      <path d="M366.53 148V132.52H369.29V135.5H369.32Q369.55 133.98 370.63 133.11Q371.71 132.24 373.51 132.24Q375.91 132.24 377.23 133.72Q378.55 135.19 378.55 137.87V139.22H375.77V137.9Q375.77 134.66 372.59 134.66Q370.98 134.66 370.15 135.59Q369.32 136.52 369.32 138.23V148Z"/>
+      <path d="M389.25 148.28Q386.46 148.28 384.76 146.62Q383.06 144.96 383.06 142.09V138.43Q383.06 135.56 384.76 133.9Q386.46 132.24 389.25 132.24Q391.1 132.24 392.5 132.98Q393.89 133.73 394.67 135.07Q395.44 136.4 395.44 138.18V140.96H385.79V142.31Q385.79 144 386.71 144.96Q387.64 145.92 389.25 145.92Q390.6 145.92 391.47 145.41Q392.34 144.9 392.51 144H395.3Q395.02 145.97 393.36 147.13Q391.7 148.28 389.25 148.28ZM385.79 138.18V138.91H392.71V138.18Q392.71 136.4 391.81 135.45Q390.91 134.49 389.25 134.49Q387.59 134.49 386.69 135.45Q385.79 136.4 385.79 138.18Z"/>
+      <path fill="#58E3C0" d="M406.56 148.28Q405.49 148.28 404.83 147.63Q404.16 146.99 404.16 145.97Q404.16 144.9 404.83 144.23Q405.49 143.55 406.56 143.55Q407.63 143.55 408.29 144.23Q408.95 144.9 408.95 145.97Q408.95 146.99 408.29 147.63Q407.63 148.28 406.56 148.28Z"/>
+    </g>
+  </g>
+</svg>
