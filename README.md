@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Ruraam/Spyk/9a8f21c3f002549aadde750d2d0c95019dc63066/.assets/spyk-banner.svg" width="700" />
+<img src="https://raw.githubusercontent.com/Ruraam/Spyk/9a8f21c3f002549aadde750d2d0c95019dc63066/.assets/spyk-banner.svg" width="700" alt="SPYK — Write less. Verify more." />
 
 
 **Less computation. Less guessing. More guarantees.**
@@ -9,6 +9,8 @@
 A project by **Ruraam Technologies**.
 
 [English](#english) · [Français](#français)
+
+</div>
 
 > **Development status:** Early native compiler prototype. This repository is currently a project presentation; source code and releases have not yet been published.
 
